@@ -11,7 +11,6 @@ export const combos = [
       "1 Bot Hierbas Rubí Dulces 70cl",
       "1 Bot Cava Eudald Eco Natura",
       "1 Bot Limoncello Sorrento 25% 70cl",
-      "1 Bot Crema de Tequila Maxica",
     ],
     meats: [
       "1 Pack Cuña Semi 225gr + Cuña Curado 200gr Coinga",
@@ -22,7 +21,7 @@ export const combos = [
       "1 Paté Pato Al Oporto 110 Gr",
     ],
     sweets: [
-      "1 Chocolate Simón Coll 70% Cacao 85gr",
+      "1 Bote Barquillos Pico Artesanos Cacao 175gr",
       "1 Surtido Tradicional Navidad Le Confitera 300gr",
       "1 Turrón Duro Almendra Can Guixé 200gr",
       "1 Turrón Choco Crujiente Pico 200gr",
@@ -40,7 +39,6 @@ export const combos = [
       "1 Bot Hierbas Rubí Dulces 70cl",
       "1 Bot Cava Eudald Eco Brut Nature",
       "1 Bot Limoncello Sammarco 25% 70cl",
-      "1 Bot Crema de Tequila Maxica",
     ],
     meats: [
       "1 Pack Cuña Semi 225gr + Cuña Curado 200gr Coinga",
@@ -51,9 +49,9 @@ export const combos = [
       "1 Paté Pato Al Oporto 110 Gr",
     ],
     sweets: [
-      "1 Chocolate Simón Coll 70% Cacao 85gr",
+      "1 Bote Barquillos Pico Artesanos Cacao 175gr",
       "1 Surtido Tradicional Navidad La Confitera 300gr",
-      "1 Turrón Blondo Almendra Can Guixé 200gr",
+      "1 Turrón Blando Almendra Can Guixé 200gr",
       "1 Turrón Duro Almendra Can Guixé 200gr",
       "1 Turrón Choco Crujiente Pico 200gr",
     ],
@@ -70,17 +68,16 @@ export const combos = [
       "1 Bot Hierbas Rubí Dulces 70cl",
       "1 Bot Cava Eudald Eco Brut Nature",
       "1 Bot Limoncello Sammarco 25% 70cl",
-      "1 Bot Crema de Tequila Maxica",
     ],
     meats: [
-      "1 Tapas Mix N° 1 (Mejillón + Sardinilla + Tacos Pota)",
+      "1 Lata Gourmet Portomar",
       "1 Pack Cuña Semi 225gr + Cuña Curado 200gr Coinga",
       "1 80gr de Jamón de Bellota Estirpe Negra al Vacío",
       "1 Chorizo Ibérico Vela 250gr",
       "1 Paté Pato Al Oporto 110 Gr",
     ],
     sweets: [
-      "1 Chocolate Simón Coll 70% Cacao 85gr",
+      "1 Bote Barquillos Pico Artesanos Cacao 175gr",
       "1 Surtido Tradicional Navidad La Confitera 300gr",
       "1 Turrón Duro Almendra Can Guixé 200gr",
       "1 Turrón Choco Crujiente Pico 200gr",
@@ -97,10 +94,9 @@ export const combos = [
       "1 Bot Vermut Endiumenjat Blanco Tradicional",
       "1 Bot Vermut Endiumenjat Rojo Tradicional",
       "1 Bot Cava Eudald Eco Brut Nature",
-      "1 Bot Crema de Tequila Maxica",
     ],
     meats: [
-      "1 Tapas Mix N° 1 (Mejillón + Sardinilla + Tacos Pota)",
+      "1 Lata Gourmet Portomar",
       "1 Pack Cuña Cemi 225gr + Cuña Curado 200gr Coinga",
       "1 Chorizo Ibérico Vela 250gr",
       "1 Jamón Reserva 7.5kg",
@@ -146,16 +142,17 @@ export const combos = [
       "1 Bot Alada Cuvée ECO Semi Crianza",
       "1 Bot Cava Eudald Eco Brut Nature",
       "1 Bot Vermut Endiumenjat Rojo Tradicional",
-      "1 Bot Crema de Tequila Maxica",
+      "1 Bot Alada Blanco ECO Chardonnay",
     ],
     meats: [
-      "1 Tapas Mix N° 1 (Mejillón+ Sardinilla+ Tacos Pota) 50gr*3",
+      "1 Lata Gourmet Portomar",
       "1 Pack Cuña Semi 225gr + Cuña Curado 200gr Coinga",
       "1 Sobrasada Xama de Sa Pobla 450gr Aprox.",
       "1 Chorizo Ibérico Vela 250gr",
       "1 Paté Pato Al Oporto 110 Gr",
     ],
     sweets: [
+      "1 Bote Barquillos Pico Artesanos Cacao 175gr",
       "1 Surtido Tradicional Navidad La Confitera 300gr",
       "1 Turrón Choco Crujiente Pico 200gr",
       "1 Turrón Blando Almendra Can Guixé 200gr",
@@ -170,7 +167,7 @@ export const combos = [
     wines: [
       "1 Bot Es Padrí 2021 Tinto Crianza",
       "1 Bot Cava Eudald Eco Brut Nature",
-      "1 Bot Crema de Tequila Maxica",
+      "1 Bot Alada Blanco ECO Chardonnay",
     ],
     meats: [
       "1 Pack Cuña Semi 225gr + Cuña Curado 200gr Coinga",
@@ -181,7 +178,7 @@ export const combos = [
     sweets: [
       "1 Surtido Tradicional Navidad La Confitera 300gr",
       "1 Turrón Choco Crujiente Pico 200gr",
-      "1 Chocolate Simón Coll 70% Cacao 85 gr",
+      "1 Bote Barquillos Pico Artesanos Cacao 175gr",
       "1 Turrón Blando Almendra Can Guixé 200gr",
       "1 Turrón Duro Almendra Can Guixé 200gr",
     ],
@@ -203,7 +200,7 @@ export const combos = [
       "1 Paté Pato Al Oporto 110 Gr",
     ],
     sweets: [
-      "1 Chocolate Simón Coll 70% Cacao 85gr",
+      "1 Bote Barquillos Pico Artesanos Cacao 175gr",
       "1 Turrón Choco Crujiente Pico 200gr",
       "1 Turrón Duro Almendra Can Guixé 200gr",
     ],
